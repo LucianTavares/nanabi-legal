@@ -1,0 +1,17 @@
+{
+  "name": "nanabi-legal",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "gerar": "node gerar.mjs",
+    "verificar": "node verificar.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "marked": "^18.4.2"
+  }
+}
