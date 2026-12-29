@@ -13,10 +13,10 @@
 </header>
 <main>
 <h1>Política de Privacidade do nanabi</h1>
-<p>Última atualização: 17/12/2026<br>Responsável: Lucian Tavares Martins da Silva · Contato: <a href="mailto:lucian.sistemas.sc@gmail.com">lucian.sistemas.sc@gmail.com</a></p>
+<p>Última atualização: 29 de dezembro de 2026<br>Responsável: Lucian Tavares Martins da Silva · Contato: <a href="mailto:lucian.sistemas.sc@gmail.com">lucian.sistemas.sc@gmail.com</a></p>
 <h2>1. O que fica no seu aparelho</h2>
 <p>O nanabi guarda no próprio aparelho os registros do bebê (alimentação, sono, fraldas, saúde, crescimento, consultas, lembretes) e as fotos e PDFs que você anexa. O app não tem conta, não pede e-mail e não envia esses registros para nenhum servidor nosso. Fotos e câmera só são acessadas quando você escolhe anexar um arquivo.</p>
-<p>Se o backup do Android estiver ligado no seu aparelho, o Google pode guardar uma cópia do banco do app na sua conta Google, segundo as configurações do sistema. Isso é feito pelo sistema, não pelo nanabi.</p>
+<p>Se o backup do Android estiver ligado no seu aparelho, o Google pode guardar uma cópia do banco do app na sua conta Google, segundo as configurações do sistema. Isso é feito pelo sistema, não pelo nanabi. Os identificadores dos serviços da seção 3 não entram nessa cópia.</p>
 <h2>2. Assinatura Premium e compras</h2>
 <p>O pagamento é feito no Google Play. O nanabi nunca vê nem guarda número de cartão ou dados de pagamento.</p>
 <p>Para saber se a assinatura está ativa, o app usa o serviço <strong>RevenueCat</strong>. Ao abrir o app, ao comprar e ao restaurar compras, o RevenueCat recebe:</p>
@@ -27,12 +27,25 @@
 </ul>
 <p>O app não envia seu nome, e-mail, os registros do bebê nem atributos de perfil ao RevenueCat, não usa o identificador de publicidade do aparelho e mantém desligados os diagnósticos opcionais do RevenueCat. A política de privacidade do RevenueCat está em <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a>.</p>
 <p>Para que &quot;Restaurar compras&quot; funcione depois de reinstalar o app, o identificador anônimo pode ser guardado também no <strong>Block Store do Google</strong>. Isso significa que o Google pode manter uma cópia desse identificador, ligada à sua conta Google, e que ele pode ser recuperado no mesmo aparelho ou em outro. Os registros do bebê não vão para o Block Store.</p>
-<h2>3. O que o app não faz nesta versão</h2>
-<p>Esta versão não tem anúncios, não tem ferramentas de análise de uso e não envia relatórios de erro. As notificações (lembretes) são geradas no aparelho.</p>
+<h2>3. Relatórios de erro e dados de uso</h2>
+<p>Esta seção vale a partir da versão 1.0.4 do app; as versões anteriores não enviam relatórios de erro nem dados de uso.<br>Para corrigir falhas e saber quais partes do app são usadas, o nanabi envia relatórios de erro e dados de uso. Isso vem <strong>ligado</strong> e você pode desligar quando quiser em <strong>Ajustes &gt; Privacidade &gt; Enviar erros e dados de uso</strong>.</p>
+<p><strong>O que você registra sobre o bebê não é enviado:</strong> nem nomes, datas, valores, anotações, fotos ou anexos. O envio de uso diz apenas, por exemplo, que a tela de sono foi aberta ou que um registro de fralda foi salvo.</p>
+<p>Usamos três serviços:</p>
+<ul>
+<li><strong>Firebase Crashlytics (Google):</strong> quando o app falha, recebe o relatório técnico (pilha de execução e mensagem do erro, estado do app e do aparelho no momento, como memória, espaço livre e orientação da tela), modelo, fabricante e versão do sistema do aparelho, versão do app, horário e um identificador de instalação.</li>
+<li><strong>Google Analytics para Firebase (Google):</strong> recebe as telas abertas e as ações feitas no app (salvar, editar, excluir, cronômetros, assinatura, exportação, permissão de notificação), primeira abertura, sessões e tempo de uso, atualizações do app e do sistema e, quando há compra na Google Play, o produto e o preço; um identificador da instância do app e um identificador de instalação do Firebase; modelo do aparelho, versão do sistema, idioma, versão do app e a <strong>localização aproximada</strong> (país, região e cidade), deduzida do endereço IP.</li>
+<li><strong>PostHog (servidores nos Estados Unidos):</strong> recebe as mesmas telas e ações; um identificador anônimo e de sessão criados pelo app; fabricante, modelo e tipo do aparelho, nome e versão do sistema, tamanho da tela, idioma, fuso horário, nome e versão do app; e a <strong>localização aproximada</strong> deduzida do endereço IP. O endereço IP é usado para essa dedução e não é guardado.</li>
+</ul>
+<p>O app não usa GPS, não pede permissão de localização, não usa o identificador de publicidade, não grava a tela e não tem anúncios. Os dados não são vendidos nem usados para publicidade. A transmissão é criptografada (HTTPS).</p>
+<p><strong>Desligar:</strong> o app para de enviar, inclusive depois de fechado e aberto de novo, descarta o que ainda não tinha sido enviado e zera o identificador do Google Analytics. O que já foi recebido continua guardado pelos prazos abaixo.</p>
+<p><strong>Por quanto tempo:</strong> relatórios de erro, 90 dias; dados de uso no Google Analytics, 14 meses; no PostHog, 1 ano.</p>
+<p>Políticas dos serviços: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a> e <a href="https://posthog.com/privacy">https://posthog.com/privacy</a>.</p>
+<p>As notificações (lembretes) continuam sendo geradas no aparelho. O app não envia notificações a partir de servidores.</p>
 <h2>4. Compartilhamento</h2>
-<p>Quando você exporta um relatório (PDF ou CSV), ele vai para onde você escolher no menu de compartilhamento do sistema. Fora isso, não compartilhamos dados com terceiros além do Google (Google Play e Block Store) e do RevenueCat, descritos acima.</p>
+<p>Quando você exporta um relatório (PDF ou CSV), ele vai para onde você escolher no menu de compartilhamento do sistema. Fora isso, não compartilhamos dados com terceiros além do Google (Google Play, Block Store, Firebase Crashlytics e Google Analytics para Firebase), do RevenueCat e do PostHog, descritos acima.</p>
 <h2>5. Seus direitos e como apagar</h2>
 <p>Os registros estão só no seu aparelho: apagar os dados do app ou desinstalá-lo os remove. Para o histórico de compras guardado pelo RevenueCat e pelo Google, escreva para <a href="mailto:lucian.sistemas.sc@gmail.com">lucian.sistemas.sc@gmail.com</a> ou use os controles da sua conta Google. Para pedir a exclusão do que o RevenueCat guarda, escreva para <a href="mailto:lucian.sistemas.sc@gmail.com">lucian.sistemas.sc@gmail.com</a> informando o número do pedido do Google Play (ele aparece no recibo enviado pelo Google); com ele localizamos o seu registro e pedimos ao RevenueCat que o apague.</p>
+<p><strong>Dados de erro e de uso:</strong> eles não têm seu nome nem seu e-mail, e o app não mostra os identificadores, por isso normalmente não conseguimos saber quais são os seus. Para parar o envio, desligue a opção em Ajustes; desinstalar o app remove os identificadores do aparelho. Esses identificadores, e os relatórios ainda não enviados, ficam fora do backup do Android e da transferência para outro aparelho. Para pedir a exclusão, escreva para <a href="mailto:lucian.sistemas.sc@gmail.com">lucian.sistemas.sc@gmail.com</a> informando o modelo do aparelho, a versão do app e as datas aproximadas de uso; apagamos o que conseguirmos localizar. Sem pedido, os dados são apagados ao fim dos prazos acima.</p>
 <h2>6. Crianças</h2>
 <p>O app é para pais e responsáveis registrarem a rotina de um bebê; não é dirigido a crianças.</p>
 <h2>7. Mudanças</h2>
